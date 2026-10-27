@@ -1,0 +1,58 @@
+import type { Collection } from "@/types";
+
+export const collections: Collection[] = [
+  {
+    id: "col-everyday",
+    slug: "everyday-bottles",
+    title: "Everyday Bottles",
+    description: "Ultra-slim, transparent hydration vessels engineered to slip alongside notebooks and laptops.",
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=80",
+    productCount: 4,
+    featured: true,
+  },
+  {
+    id: "col-steel",
+    slug: "steel-collection",
+    title: "Steel Collection",
+    description: "Double-wall vacuum insulated 304 food-grade stainless steel with powder-coat finishes.",
+    image: "https://images.unsplash.com/photo-1589365278144-c9e705f843ba?auto=format&fit=crop&w=900&q=80",
+    productCount: 4,
+    featured: true,
+  },
+  {
+    id: "col-compact",
+    slug: "compact-collection",
+    title: "Compact Collection",
+    description: "Pocket-sized hydration designs built for brief commutes, evening runs, and minimal carry.",
+    image: "https://images.unsplash.com/photo-1570554886111-e80fcca6a029?auto=format&fit=crop&w=900&q=80",
+    productCount: 3,
+    featured: true,
+  },
+  {
+    id: "col-travel",
+    slug: "travel-essentials",
+    title: "Travel Essentials",
+    description: "Tailored heavyweight organic canvas totes and padded slings designed for slim hydration profiles.",
+    image: "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=80",
+    productCount: 3,
+    featured: true,
+  },
+  {
+    id: "col-accessories",
+    slug: "carry-accessories",
+    title: "Carry Accessories",
+    description: "Architectural desk stands, tactile silicone protective sleeves, and precision-turned metallic lids.",
+    image: "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=80",
+    productCount: 4,
+    featured: true,
+  },
+  {
+    id: "col-bundles",
+    slug: "gift-sets",
+    title: "Gift Sets & Bundles",
+    description: "Curated duos and executive bundles pairing flagship vessels with precision carry accessories.",
+    image: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80",
+    productCount: 2,
+    featured: true,
+  },
+];
